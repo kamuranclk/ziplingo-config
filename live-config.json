@@ -1,0 +1,13 @@
+{
+  "livesRegenMinutes": 20,
+  "livesRefillGems": 20,
+  "reviveGemCost": 15,
+  "wheelAdSpinsPerDay": 3,
+  "levelCoinMultiplier": 1.0,
+  "latestVersion": "1.0.0",
+  "minVersion": "",
+  "iosStoreUrl": "",
+  "androidStoreUrl": "",
+  "updateMessageTr": "",
+  "updateMessageEn": ""
+}
